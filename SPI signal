@@ -1,0 +1,11 @@
+| Signal     | Meaning                                |
+| ---------- | -------------------------------------- |
+| `MOSI`     | Master Out Slave In                    |
+| `MISO`     | Master In Slave Out                    |
+| `SCLK`     | Serial Clock                           |
+| `CS`       | Chip Select                            |
+| `start`    | Starts SPI transmission                |
+| `data_in`  | 8-bit data to transmit                 |
+| `data_out` | 8-bit data received                    |
+| `busy`     | High while communication is active     |
+| `done`     | High for one clock cycle when finished |

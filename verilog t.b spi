@@ -1,0 +1,6 @@
+MASTER                         SLAVE
+
+MOSI  ----------------------->  Data Input
+MISO  <-----------------------  Data Output
+SCLK  ----------------------->  Clock
+CS    ----------------------->  Slave Select
